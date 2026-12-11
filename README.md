@@ -44,6 +44,7 @@ Strong focus on:
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Rust](https://img.shields.io/badge/Rust-ED8B00?style=for-the-badge&logo=rust&logoColor=white)
 
 ### Minecraft
 ![Spigot](https://img.shields.io/badge/Spigot-ED8106?style=for-the-badge&logo=minecraft&logoColor=white)
@@ -71,7 +72,7 @@ Strong focus on:
 
 <div align="center">
 
-[![HCFAlerts Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=HCFAlerts&theme=github-compact&hide_border=true&bg_color=0D1117&color=58A6FF&line=58A6FF&point=58A6FF)](https://github.com/HCFAlerts)
+[![HCFAlerts' GitHub stats](https://gitshine.com/card/HCFAlerts?theme=transparent&layout=sky)](https://gitshine.com/stats/HCFAlerts)
 
 </div>
 
